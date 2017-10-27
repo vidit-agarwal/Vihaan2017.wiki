@@ -5,6 +5,7 @@ Blood is vital
 Blood ID  
 Donor  
 location  
+transisit location  
 last location  
 recipient  
 blood group  
