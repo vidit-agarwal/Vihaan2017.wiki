@@ -6,12 +6,13 @@ Blood is vital
 Blood ID  
 Donor  
 location  
-time stamp  
+timestamp  
 last location  
 recipient  
 blood group  
 Hash  
 previous hash
+nonce
 
 ## Transit Table
 Blood ID  
