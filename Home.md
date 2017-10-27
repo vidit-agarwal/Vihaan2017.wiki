@@ -7,7 +7,7 @@ Blood ID
 Donor  
 location  
 timestamp  
-last location  
+previous location  
 recipient  
 blood group  
 Hash  
