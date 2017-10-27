@@ -11,7 +11,7 @@ last location
 recipient  
 blood group  
 Hash  
-previous hash
+previous hash  
 nonce
 
 ## Transit Table
