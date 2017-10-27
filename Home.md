@@ -6,6 +6,7 @@ Blood is vital
 Blood ID  
 Donor  
 location  
+time stamp  
 last location  
 recipient  
 blood group  
