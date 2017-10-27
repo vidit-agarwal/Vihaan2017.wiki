@@ -10,7 +10,7 @@ last location
 recipient  
 blood group  
 Hash  
-previous hack
+previous hash
 
 ## Transit Table
 Blood ID  
